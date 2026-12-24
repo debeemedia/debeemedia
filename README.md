@@ -18,8 +18,8 @@ I build reliable server-side systems, AI-powered products, and containerized inf
 ### Featured Projects
 
 - **[Vault-Zip](https://github.com/debeemedia/vault-zip)** — Encrypted file storage and distribution system built with AdonisJS, Node.js streams, PostgreSQL, AWS S3, and Docker. Features on-the-fly AES-256-GCM envelope encryption, zero-downtime key rotation, magic-byte stream validation, and a 100% command-coverage test suite.
-- **[FarmXnap](https://github.com/farmxnap/farmxnap-backend)** — Agricultural AI & fintech platform built with AdonisJS, React, PostgreSQL, Redis, Docker, Nginx, and Google Gemini AI for crop disease photo diagnosis, with Paystack integration.
-  [Frontend](https://github.com/debeemedia/farmxnap-frontend)
+- **[FarmXnap](https://github.com/orgs/FarmXnap/repositories)** — Agricultural AI & fintech platform built with AdonisJS, React, PostgreSQL, Redis, Docker, Nginx, and Google Gemini AI for crop disease photo diagnosis, with Paystack integration.
+  [Live](https://farmxnap.vercel.app/)
 - **[NairaBook](https://github.com/debeemedia/nairabook)** — AI-powered voice and text bookkeeping app with a WhatsApp-style interface and merchant dashboard. Uses Gemini and Groq models to turn Pidgin English, Igbo, and Yoruba inputs into structured sales, expense, debt, and inventory records with spreadsheet export.
 - **[HiveDocs](https://github.com/debeemedia/multi-rate-pricing-calculator)** — Multi-rate document and invoicing pricing calculator built with AdonisJS and Edge templates, featuring cookie-based session auth, line-item discounts & custom tax rates, summary report filtering, and PDF export.
   [Live](https://hive-docs.onrender.com/)
